@@ -59,28 +59,12 @@
             padding: clamp(24px, 4.8vw, 64px) 12% 12px;
             overflow: hidden;
         }
-        .hero-masthead::before,
-        .hero-masthead::after {
+        .hero-masthead::before {
             content: "";
             position: absolute;
-            inset: 0 auto 0 0;
-            width: clamp(46px, 13.2vw, 170px);
+            inset: 0;
             z-index: -1;
-            background: url("imagens/solu-odontologia-avancada.webp") left top / 492.3077% 100% no-repeat;
-            mask-image: linear-gradient(to bottom, #000 72%, transparent);
-        }
-        .hero-masthead::after {
-            inset: 0 0 0 auto;
-            transform: scaleX(-1);
-        }
-        .hero-masthead-trim {
-            position: absolute;
-            inset: 0 0 auto;
-            display: block;
-            width: 100%;
-            height: clamp(11px, 1.45vw, 19px);
-            border-bottom: 1px solid #8b6236;
-            background: #211309;
+            background: url("imagens/moldura-solu.webp") center top / 100% 100% no-repeat;
             pointer-events: none;
         }
         .hero-brand-mark {
@@ -202,17 +186,6 @@
 
     <header class="hero-section" id="heroSection">
         <div class="hero-masthead">
-            <svg class="hero-masthead-trim" aria-hidden="true" focusable="false">
-                <defs>
-                    <pattern id="solu-trim" patternUnits="userSpaceOnUse" width="108" height="19">
-                        <svg id="solu-trim-tile" width="54" height="19" viewBox="6 12 190 67" preserveAspectRatio="none">
-                            <image href="imagens/solu-odontologia-avancada.webp" width="1536" height="1024" />
-                        </svg>
-                        <use href="#solu-trim-tile" transform="translate(108 0) scale(-1 1)" />
-                    </pattern>
-                </defs>
-                <rect width="100%" height="100%" fill="url(#solu-trim)" opacity=".84" />
-            </svg>
             <svg class="hero-brand-mark" viewBox="315 340 985 304" width="985" height="304" role="img" aria-label="Solu Odontologia Avançada">
                 <image href="imagens/solu-odontologia-avancada.webp" width="1536" height="1024" />
             </svg>
