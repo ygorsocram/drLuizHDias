@@ -64,7 +64,7 @@
             content: "";
             position: absolute;
             inset: 0 auto 0 0;
-            width: clamp(42px, 12vw, 150px);
+            width: clamp(46px, 13.2vw, 170px);
             z-index: -1;
             background: url("imagens/solu-odontologia-avancada.webp") left top / 492.3077% 100% no-repeat;
             mask-image: linear-gradient(to bottom, #000 72%, transparent);
@@ -76,11 +76,12 @@
         .hero-masthead-trim {
             position: absolute;
             inset: 0 0 auto;
-            height: clamp(6px, 1vw, 12px);
-            border-bottom: 1px solid #b08852;
-            background-color: #27170f;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='12' viewBox='0 0 26 12'%3E%3Cpath d='M0 6L6.5 0 13 6 19.5 0 26 6 19.5 12 13 6 6.5 12Z' fill='none' stroke='%23b08852' stroke-width='.65' opacity='.75'/%3E%3C/svg%3E");
-            background-position: center;
+            display: block;
+            width: 100%;
+            height: clamp(11px, 1.45vw, 19px);
+            border-bottom: 1px solid #8b6236;
+            background: #211309;
+            pointer-events: none;
         }
         .hero-brand-mark {
             display: block;
@@ -201,7 +202,17 @@
 
     <header class="hero-section" id="heroSection">
         <div class="hero-masthead">
-            <span class="hero-masthead-trim" aria-hidden="true"></span>
+            <svg class="hero-masthead-trim" aria-hidden="true" focusable="false">
+                <defs>
+                    <pattern id="solu-trim" patternUnits="userSpaceOnUse" width="108" height="19">
+                        <svg id="solu-trim-tile" width="54" height="19" viewBox="6 12 190 67" preserveAspectRatio="none">
+                            <image href="imagens/solu-odontologia-avancada.webp" width="1536" height="1024" />
+                        </svg>
+                        <use href="#solu-trim-tile" transform="translate(108 0) scale(-1 1)" />
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#solu-trim)" opacity=".84" />
+            </svg>
             <svg class="hero-brand-mark" viewBox="315 340 985 304" width="985" height="304" role="img" aria-label="Solu Odontologia Avançada">
                 <image href="imagens/solu-odontologia-avancada.webp" width="1536" height="1024" />
             </svg>
